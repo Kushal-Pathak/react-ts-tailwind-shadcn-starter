@@ -1,6 +1,6 @@
 # React TS Tailwind shadcn Starter
 
-A minimal, preconfigured starter project for building React applications without repeating the initial setup.
+A minimal, preconfigured React starter repository with TypeScript, Vite, Tailwind CSS and shadcn/ui. Follow the steps below to create an independent project without repeating the initial setup.
 
 ## Tech Stack
 
@@ -14,44 +14,72 @@ A minimal, preconfigured starter project for building React applications without
 
 ## Getting Started
 
-Clone the repository and run:
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Kushal-Pathak/react-ts-tailwind-shadcn-starter.git my-app
+cd my-app
+```
+
+### 2. Remove the original Git history and remote
+
+macOS/Linux:
+
+```bash
+rm -rf .git
+```
+
+Windows (PowerShell):
+
+```powershell
+Remove-Item -Recurse -Force .git
+```
+
+### 3. Initialize a new Git repository
+
+```bash
+git init -b main
+```
+
+### 4. Rename the project
+
+```bash
+npm pkg set name="my-app"
+```
+
+### 5. Install dependencies
 
 ```bash
 npm install
+```
+
+### 6. Start the development server
+
+```bash
 npm run dev
 ```
 
-Open `http://localhost:5173` in your browser.
+Open http://localhost:5173 and start coding.
 
 ## Available Scripts
 
 | Command | Description |
 | --- | --- |
-| `npm run dev` | Start the development server |
+| `npm run dev` | Start development server |
 | `npm run build` | Build for production |
 | `npm run lint` | Check code quality |
-| `npm run preview` | Preview the production build |
+| `npm run preview` | Preview production build |
 
 ## Adding shadcn/ui Components
 
 ```bash
-npx shadcn@latest add button card
+npx shadcn@latest add button card dialog
 ```
 
 ## Path Aliases
 
-Absolute imports are configured using `@/`:
+Use `@/` to import files from the `src/` directory.
 
 ```tsx
 import { Button } from "@/components/ui/button";
 ```
-
-## Features
-
-- Preconfigured development environment
-- Light and dark theme variables
-- Reusable and customizable UI components
-- TypeScript path aliases
-- ESLint configured for React and shadcn/ui
-
-Clone, customize, and start building.
